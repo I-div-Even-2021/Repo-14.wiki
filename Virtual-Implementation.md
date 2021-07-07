@@ -16,6 +16,12 @@
 ### 6. Temperature Sensor
 ![](https://user-images.githubusercontent.com/83944966/124372009-e898b000-dca4-11eb-9244-0a448e130282.png)
 
+### 7.Body
+![](https://user-images.githubusercontent.com/83944966/124725697-b304f880-df2a-11eb-9af5-daddc1e94e2f.png)
+  
+
+# Assembly of Entire System
+![](https://user-images.githubusercontent.com/83944966/124728721-71298180-df2d-11eb-848d-7dd06d93b764.png)
 # Circuit Diagram
 ### 1. Gas Sensor
 ![](https://user-images.githubusercontent.com/83944966/124373385-8ee9b300-dcaf-11eb-9d65-62fcc2156963.png)
