@@ -31,4 +31,5 @@
 
 ### 3. Ultrasonic Distance Sensor
 ![](https://user-images.githubusercontent.com/83944966/124381742-c1140880-dce1-11eb-9501-752573780d31.png)
-
+### 4.PIR sensor
+https://user-images.githubusercontent.com/83966049/125264982-03f96000-e322-11eb-8e15-61b936b284c3.png
