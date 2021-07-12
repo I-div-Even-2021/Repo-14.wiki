@@ -49,7 +49,7 @@
 |6    |Buzzer|1|
 |8    |Ultrasonic sensor|1|
 |7    |wires|10|
-|9    |wheels| |
+|9    |wheels|4|
 |10   |Smoke sensor|1|
 |11   |Tilt sensor|1|
 |12   |Chessi|1|
