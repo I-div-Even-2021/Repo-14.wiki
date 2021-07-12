@@ -31,5 +31,9 @@
 
 ### 3. Ultrasonic Distance Sensor
 ![](https://user-images.githubusercontent.com/83944966/124381742-c1140880-dce1-11eb-9501-752573780d31.png)
-### 4.PIR sensor
+
+### 4. PIR sensor
 ![](https://user-images.githubusercontent.com/83966049/125264982-03f96000-e322-11eb-8e15-61b936b284c3.png)
+
+### 5. Tilt Sensor
+![](https://user-images.githubusercontent.com/83966049/125267596-9995ef00-e324-11eb-9e3f-0220ee49e1d3.png)
