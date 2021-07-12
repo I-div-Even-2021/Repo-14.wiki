@@ -37,3 +37,32 @@
 
 ### 5. Tilt Sensor
 ![](https://user-images.githubusercontent.com/83966049/125267596-9995ef00-e324-11eb-9e3f-0220ee49e1d3.png)
+Component name 
+Number
+Servo DC motor
+4
+Chains
+2
+Semi-Spherical container
+1
+Arduino -Uno
+1
+PIR sensor
+1
+Buzzer
+1
+Ultrasonic sensor
+1
+wires
+10
+wheels
+4
+Smoke sensor
+1
+Tilt sensor
+1
+Chessi
+1
+Battery 
+1
+
