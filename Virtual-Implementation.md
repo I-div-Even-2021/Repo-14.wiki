@@ -46,13 +46,7 @@
 ## F. Bill of materials
 |Sl.no|Part           | Material    |Specification        |Quantity|Weight|
 |-----|---------------|-------------|---------------------|--------|------|
-|1    |Base           |Acrylic Sheet|l X w X h = 45cm X 40cm X 0.25cm; l X w X h = 45cm X 13cm X 0.25cm; l X w X h= 40cm X 13cm X 0.25cm; | 2 Sheets each *3set =6 Sheets| 0.915Kg|
-                                    
-
-
-
-
-
+|1    |Base   |Acrylic Sheet|l X w X h = 45cm X 40cm X 0.25cm; l X w X h = 45cm X 13cm X 0.25cm; l X w X h= 40cm X 13cm X 0.25cm; | 2 Sheets each *3set=6 Sheets| 0.915Kg|                                    
 |1    |Servo DC motor|1|
 |2    |DC motor|4|
 |3    |Chains|4|
