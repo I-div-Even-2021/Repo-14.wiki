@@ -46,19 +46,43 @@
 ## F. Bill of materials
 |Sl.no|Part           | Material    |Specification        |Quantity|Weight|
 |-----|---------------|-------------|---------------------|--------|------|
-|1    |Base   |Acrylic Sheet|l X w X h = 45cm X 40cm X 0.25cm; l X w X h = 45cm X 13cm X 0.25cm; l X w X h= 40cm X 13cm X 0.25cm; | 2 Sheets each *3set=6 Sheets| 0.915Kg|                                    
-|1    |Servo DC motor|1|
-|2    |DC motor|4|
-|3    |Chains|4|
-|4    |Semi-Spherical container|1|
-|5    |Arduino -Uno|1|
-|6    |PIR sensor|1|
-|7    |Buzzer|1|
-|8    |Ultrasonic sensor|1|
-|9    |wires|10|
-|10   |wheels|4|
-|11   |Smoke sensor|1|
-|12   |Tilt sensor|1|
-|13   |Chessi|1|
-|14   |Battery|1|
+|1    |Base   |Acrylic Sheet|l X w X h = 25cm X 20cm X 0.20cm; l X w X h = 25cm X 10cm X 0.20cm; l X w X h= 20cm X 10cm X 0.20cm; | 2 Sheets each *3set=6 Sheets| 450grams|                                    
+|1    |Servo DC motor|----|30rpm|1|36grams|
+|2    |DC motor|----|30rpm|4|80grms|
+|3    |Chains|Rubber|l X w X h = 35cm X 1.5cm X 0.5cm ; l X w X h = 20cm X 1.5cm X 0.5cm | 2 chain each | 100grams|
+|4    |Semi-Spherical hollow container|Acrylic Sheet| radius=9cm , thickness=1cm | 1 | 150 grams|
+|5    |Arduino -Uno|----|----|1|-|
+|6    |PIR sensor|----|----|1|-|
+|7    |Buzzer|----|----|1|-|
+|8    |Ultrasonic Distance sensor|----|----|1|-|
+|9    |wires|----|----|30|-|
+|10   |wheels|Rubber|R4 cm|4|120grams|
+|11   |Smoke sensor|----|----|1|-|
+|12   |Arms | Acrylic sheets|----|2|50grams|
+|13   |Battery|----|----|1|-|
+
+## Motor Sizing
+Number of Dc motors used =4
+Torque
+
+Number of DC Motors used = 4
+TORQUE = F x r in Kg-cm
+Where, M=mass in Kg, F=force in newton
+M = mass = 800 g 
+D = diameter = 8 cm
+r = radius = 4 cm
+Torque in Kg-cm
+T = M x r
+T = 800 x 10^-3 x 4
+T = 3.2 Kg-cm
+Factor of safety F.S = 1.5
+T = M x r X F.s
+T = 800 x 10^-3 x 4 x 1.5
+T = 4.8 Kg-cm
+With Reference to the rated Torque, the speed of the motor should be 30 RPM.
+
+
+
+
+
 
